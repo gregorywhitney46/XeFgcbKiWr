@@ -1,0 +1,8 @@
+import random
+
+numbers = [random.randint(1, 100) for _ in range(20)]
+
+sum_numbers = sum(numbers)
+
+print(numbers)
+print(sum_numbers)
